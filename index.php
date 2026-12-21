@@ -9,5 +9,8 @@
   <h1>Versión 1</h1>
   <p>Estado: sin cambios todavía.</p>
 </body>
+  <?php
+    echo "nuevo cambio"
+  ?>
 </html>
 
